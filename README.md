@@ -1,0 +1,1 @@
+# mintmandoo-ai-projects
